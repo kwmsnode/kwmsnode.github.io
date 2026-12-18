@@ -2,10 +2,11 @@ body {
     background-color: rgb(20, 20, 20);
     margin: 0;
     padding: 0;
+    color: rgb(230, 230, 230);
+    font-family: sans-serif;
 }
 .nav {
-    background-color: black;
-    color: white;
+    background-color: rgb(40, 40, 40);
     padding: 8px;
 }
 .nav * {
@@ -20,13 +21,12 @@ body {
     margin-right: 8px;
 }
 .nav-item a {
-    color: white;
+    color: rgb(230, 230, 230);
 }
 
 .content {
     margin: 8px;
     padding: 8px;
-    color: white;
 }
 .content h1, h2, h3, p {
     margin: 0;
