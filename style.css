@@ -1,0 +1,48 @@
+body {
+    background-color: rgb(20, 20, 20);
+    margin: 0;
+    padding: 0;
+}
+.nav {
+    background-color: black;
+    color: white;
+    padding: 8px;
+}
+.nav * {
+    margin: 0;
+    padding: 0;
+}
+.nav-menu {
+    display: flex;
+    list-style: none;
+}
+.nav-item {
+    margin-right: 8px;
+}
+.nav-item a {
+    color: white;
+}
+
+.content {
+    margin: 8px;
+    padding: 8px;
+    color: white;
+}
+.content h1, h2, h3, p {
+    margin: 0;
+    margin-bottom: 8px;
+    padding: 0;
+}
+.content *:last-child {
+    margin-bottom: 0;
+}
+
+.h1-size {
+    font-size: 2rem;
+}
+.h2-size {
+    font-size: 1.8rem;
+}
+.h3-size {
+    font-size: 1.2rem;
+}
